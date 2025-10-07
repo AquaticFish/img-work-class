@@ -1,26 +1,30 @@
-*{
-    box-sizing: border-box;
-
-}
-
-body{
-    background-color: honeydew;
-    font-size: 110%;
-
-}
-
-img{
+.landscape {
     max-width: 100%;
     height: auto;
 }
 
-p{
-    line-height: 150%;
-    max-width: 50ch;
+
+.portrait{
+    max-width: 100%;
+    height: auto;
 }
 
 
-@media only screen and (max-width:480px){
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*@media only screen and (max-width:480px){
     body{
         background-color: blue;
     }
@@ -36,4 +40,5 @@ body{
 }
 
 }
+*/
     
