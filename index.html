@@ -23,8 +23,27 @@
     <picture>
         <source media="(orientation:portrait)" srcset="img/calgary-tower-portrait.webp" width="497" height="750" class="portrait">
         <img src="img/calgary-tower-landscape.webp" alt="The Calgary tower in landscape styles" width="700" height="393"
-            class="landscape">
+            class="landscape" loading="lazy">
     </picture>
+
+<h2> Change a Landscape based on width</h2>
+<picture>
+    <!-- Desktop first-->
+    <source media="(max-width:450px)" srcset="img/small.png" class="landscape" loading="lazy">
+     <source media="(max-width:650px)" srcset="img/medium.png" class="landscape" loading="lazy">
+     <img src="img/large.png" alt="Banner img" width="900" height="340" class="landscape" loading="lazy">
+
+</picture>
+<h2>
+    Change a landscape img mobile first
+</h2>
+<picture>
+    <source media="(max-width:450px)" srcset="img/sunglasses-full.webp" class="landscape" loading="lazy" width="1200" height="800">
+    <source media="(max-width:650px)" srcset="img/sunglasses-med.webp" class="landscape" loading="lazy" width="600" height="400">
+    <img src="img/sunglasses-small.webp" alt="Small sunglasses img for mobile" width="350" height="233" class="landscape" loading="lazy">
+</picture>
+
+
 </body>
 
 </html>
